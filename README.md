@@ -42,7 +42,3 @@
 - **OCR:** Tesseract.js / Python backend service
 - **Authentication:** JWT-based auth
 - **Other:** FFmpeg (for media processing), Bull.js (job queue)
-
----
-
-## Project Structure
