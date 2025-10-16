@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Nymos 🚀
+**The all-in-one PDF & Media Management Platform**
 
-## Getting Started
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)](https://github.com/yourusername/nymos)
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Overview
+**Nymos** is a responsive, web-based platform that provides powerful tools for managing PDFs, images, and media files. Designed for both personal and professional use, it allows users to efficiently manipulate documents, extract text, sign files, and handle media content with ease. Nymos integrates seamlessly with cloud storage and includes a job queue to handle heavy processing tasks.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Main Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### PDF Tools
+- Merge multiple PDFs into one file
+- Split PDFs into individual pages
+- Compress PDFs to reduce file size
+- Convert PDFs to other formats (Word, Image, etc.)
+- Extract text from PDFs using OCR
+- Sign PDF documents digitally
 
-## Learn More
+### Media Tools
+- Download YouTube videos (user-owned or Creative Commons)
+- Download Instagram content (from authenticated accounts)
+- Export Spotify playlists metadata (no audio download)
 
-To learn more about Next.js, take a look at the following resources:
+### Platform Features
+- Responsive and intuitive web interface
+- Cloud storage integration (Google Drive, Dropbox, etc.)
+- Background job queue for heavy processing tasks
+- Secure user authentication and session management
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Tech Stack
+- **Frontend:** React.js, Tailwind CSS, Next.js
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB, Redis (for job queue & caching)
+- **Storage:** AWS S3 / Google Drive API
+- **OCR:** Tesseract.js / Python backend service
+- **Authentication:** JWT-based auth
+- **Other:** FFmpeg (for media processing), Bull.js (job queue)
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Project Structure
